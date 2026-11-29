@@ -81,7 +81,7 @@ export const features = [
   },
   {
     title: "Privacy-first by design",
-    text: "MRI Plan does not collect, store, process, or transmit patient information or Protected Health Information.",
+    text: "MRI Plan is not designed or intended to collect patient information or Protected Health Information. Practice never requires patient data.",
   },
 ];
 
@@ -106,7 +106,7 @@ export const processSteps = [
 
 export const trustMetrics = [
   { value: "17", label: "Core planning modules in development" },
-  { value: "0", label: "Patient records or PHI collected" },
+  { value: "3", label: "Imaging planes: axial, sagittal, and coronal" },
   { value: "2", label: "Platforms available: iOS/iPadOS and Android" },
   { value: "7", label: "Languages supported" },
 ];
@@ -148,7 +148,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "Is any real patient data used in the app?",
     answer:
-      "No. MRI Plan does not collect, store, process, or transmit patient information or Protected Health Information. The simulator is intended for education, not clinical use.",
+      "No. MRI Plan is an educational simulator and is not designed or intended to collect patient information or Protected Health Information. Please do not enter patient information in the app, in support reports, or in messages to us. The simulator is intended for education, not clinical use.",
   },
   {
     question: "What planning modules are included?",
@@ -166,9 +166,9 @@ export const faqItems: FaqItem[] = [
       "MRI Plan is available for iPhone and iPad on the App Store and for Android on Google Play.",
   },
   {
-    question: "Will MRI Plan be free?",
+    question: "Is MRI Plan free?",
     answer:
-      "Pricing has not been finalized yet. Details on free access, one-time pricing, or a subscription model will be published on this website.",
+      "MRI Plan is free to download, and the Brain Routine protocol is available for free after you create an account. Full access requires an MRI Plan Pro subscription, available as monthly and annual plans through the App Store or Google Play. Current prices are shown in the app and may vary by country and platform.",
   },
   {
     question: "Who built MRI Plan?",
@@ -182,7 +182,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "How do I delete my MRI Plan account?",
     answer:
-      "You can permanently delete your MRI Plan account from the app by going to Profile → Account Settings → Delete Account and following the confirmation steps. Deleting your account removes the account information and associated learning data handled by MRI Plan. It does not automatically cancel an active Apple App Store or Google Play subscription. If you cannot access the app, visit our Account Deletion page or email contact@mriplanapp.com from the email address associated with your account.",
+      "You can delete your MRI Plan account from the app by going to Profile → Account Settings → Delete Account and following the confirmation steps. This deletes your account and profile, saved learning progress, app preferences, registered devices, and support screenshots stored with your account. Some limited information may remain, such as subscription records kept by Apple or Google, support reports with your account details removed, support emails, records that protect your subscription ownership, and copies in service providers' backups and logs until they expire. Deleting your account does not automatically cancel an active Apple App Store or Google Play subscription. For details, or if you cannot access the app, visit our Account Deletion page or email contact@mriplanapp.com from the email address associated with your account.",
     links: [
       { label: "Account Deletion page", href: "/delete-account" },
       { label: "contact@mriplanapp.com", href: "mailto:contact@mriplanapp.com" },

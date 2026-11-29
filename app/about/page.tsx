@@ -50,7 +50,7 @@ export default function AboutPage() {
             </article>
             <article>
               <h3>Strict separation from patient data</h3>
-              <p>MRI Plan is a training simulator only and does not collect, store, process, or transmit PHI.</p>
+              <p>MRI Plan is a training simulator only. It is not designed or intended to collect patient information or PHI, and practice never requires it.</p>
             </article>
           </StaggerGroup>
         </div>

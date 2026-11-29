@@ -56,7 +56,7 @@ export default function HomePage() {
             </article>
             <article>
               <h3>Education-first, privacy-first</h3>
-              <p>It is a training simulator, not a clinical device, and it does not collect, store, process, or transmit PHI.</p>
+              <p>It is a training simulator, not a clinical device, and it is not designed or intended to collect patient information or PHI.</p>
             </article>
             <article>
               <h3>Built for repeatable learning</h3>

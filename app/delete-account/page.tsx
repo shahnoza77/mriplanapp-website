@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { site } from "@/data/content";
@@ -15,7 +16,10 @@ export default function DeleteAccountPage() {
       <div className="container legal-content account-deletion-content">
         <Breadcrumbs path="/delete-account" current="Delete Account" />
         <h1>Delete Your MRI Plan Account</h1>
-        <p>MRI Plan users can permanently delete their account and associated app data at any time.</p>
+        <p>
+          MRI Plan users can delete their account and associated app data at any time, except for the limited
+          information described under “Information that may remain.”
+        </p>
 
         <h2>Delete your account in the app</h2>
         <ol>
@@ -23,7 +27,10 @@ export default function DeleteAccountPage() {
           <li>Go to Profile.</li>
           <li>Open Account Settings.</li>
           <li>Select Delete Account.</li>
-          <li>Follow the confirmation steps.</li>
+          <li>
+            Follow the confirmation steps. For your security, you will be asked to confirm your password, or to sign in
+            again with Apple or Google.
+          </li>
         </ol>
         <p>Deleting the MRI Plan app from your device does not delete your account.</p>
 
@@ -34,6 +41,10 @@ export default function DeleteAccountPage() {
         </p>
         <p>Use the subject line: “Delete My MRI Plan Account.”</p>
         <p>We may ask you to verify that you own the account. Never send your password.</p>
+        <p>
+          Support reports sent while you were signed out are not linked to an account. You can still ask us to delete
+          them by describing the report, for example its date and title.
+        </p>
 
         <h2>Data deleted with your account</h2>
         <p>
@@ -41,37 +52,71 @@ export default function DeleteAccountPage() {
           associated with that account:
         </p>
         <ul>
-          <li>Account and profile information</li>
-          <li>Saved learning progress and completed exercises</li>
+          <li>Account and profile information, and sign-in sessions</li>
+          <li>Saved learning progress, practice history, and completed exercises stored with the account</li>
           <li>App preferences and settings associated with the account</li>
           <li>Registered device records</li>
-          <li>Stored profile images, feedback attachments, and user exports associated with the account</li>
+          <li>Support screenshots and other files stored with the account</li>
         </ul>
-        <p>Device-wide settings are preserved.</p>
+        <p>If you signed in with Apple, MRI Plan also asks Apple to revoke the app’s access to your Apple account.</p>
 
         <h2>Information that may remain</h2>
-        <p>
-          Subscription and transaction records are processed by the Apple App Store or Google Play and may be
-          retained by those services according to their policies.
-        </p>
+        <ul>
+          <li>
+            <strong>Subscription and transaction records:</strong> these are processed by the Apple App Store or Google
+            Play and may be retained by those services according to their policies.
+          </li>
+          <li>
+            <strong>Support reports:</strong> the text of a support report may remain, including anything you wrote in
+            the report, along with the related exam, protocol, or plane and technical details (app version, device model,
+            and operating system version), after its account ID, email address, and screenshot link are removed.
+          </li>
+          <li>
+            <strong>Support correspondence:</strong> reports delivered to our support inbox, including attached
+            screenshot copies, website contact messages, and emails you exchanged with us remain there until deleted. You
+            can ask us to delete them.
+          </li>
+          <li>
+            <strong>Audit records:</strong> these may remain with their account reference removed.
+          </li>
+          <li>
+            <strong>Deletion and identity records:</strong> MRI Plan keeps a record of the account deletion. It may also
+            keep one-way, keyed fingerprints of the email address, Apple account, or Google account used to sign in; these
+            cannot be converted back into the original information. These records let us verify subscription ownership if
+            you return with the same sign-in, and prevent another account from claiming your subscription. The related
+            subscription customer record may remain with RevenueCat, the subscription service used by MRI Plan, for this
+            purpose.
+          </li>
+          <li>
+            <strong>Backups and logs:</strong> copies may remain in our service providers’ backups and technical logs
+            until they expire under those providers’ schedules.
+          </li>
+          <li>
+            <strong>On your device:</strong> settings and saved planning positions stored only on your device remain
+            until you remove the app. On iPhone and iPad, the app’s device identifier may remain in the device’s secure
+            storage even after the app is removed.
+          </li>
+        </ul>
+
+        <h2>Subscriptions</h2>
         <p>
           <strong>Deleting an MRI Plan account does not automatically cancel an active subscription.</strong>{" "}
-          Users must manage or cancel their subscription separately through the Apple App Store or Google Play.
+          Manage or cancel your subscription separately:
         </p>
-        <p>
-          Feedback text may remain after its account ID, email address, and screenshot link are removed.
-          Audit records may also remain with their account reference removed.
-        </p>
-        <p>
-          MRI Plan retains a record of account deletion and may retain protected identity verification records
-          to verify ownership when restoring subscription access. Related subscription customer records may
-          remain with RevenueCat, the subscription service used by MRI Plan, for this purpose.
-        </p>
+        <ul>
+          <li>iPhone and iPad: Settings → your name → Subscriptions</li>
+          <li>Android: Google Play → Profile → Payments &amp; subscriptions → Subscriptions</li>
+        </ul>
 
         <h2>Medical information</h2>
         <p>
-          MRI Plan is an educational simulator. It does not collect, store, or process patient records,
-          medical records, or Protected Health Information.
+          MRI Plan is an educational simulator. It is not designed or intended to collect patient records, medical
+          records, or Protected Health Information, and users must not submit them.
+        </p>
+
+        <h2>More information</h2>
+        <p>
+          See our <Link href="/privacy-policy">Privacy Policy</Link> for details.
         </p>
 
         <h2>Need help?</h2>
